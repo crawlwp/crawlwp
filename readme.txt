@@ -18,7 +18,7 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 
 == Changelog ==
 
-= 3.4.0 =
+= 3.4.0 - 2026-12-15 =
 * Requires PHP 8.1, WordPress 6.9 and CrawlWP 3.2.0 or later.
 * Added Site Audit: a weekly check of every published page, with a health score, each issue explained, quick audits, a choice of which checks run, and titles and descriptions you can fix in place.
 * Added Content Refresh: pages losing Google clicks, the keywords behind the loss, and whether a refresh worked.
@@ -40,71 +40,71 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 * Fixed: post authors could edit the saved Google inspection result through Custom Fields.
 * Fixed: the Send Test Email link in Email Reports is built safely.
 
-= 3.3.1 =
+= 3.3.1 - 2026-10-12 =
 * SEO Indexing: bulk submit sends immediately and only for connected engines
 * Search Performance: consistent trend direction and neutral state.
 * Multilingual: published/indexable alternates only, no Polylang/WPML duplicates.
 * Sitemaps: improved cache flushing to prevent stale records.
 * Cron events cleared on deactivation; uninstall respects Remove Data.
 
-= 3.3.0 =
+= 3.3.0 - 2026-09-21 =
 * Added Advanced sitemaps (html, video, Google News)
 * Added Internal linking feature.
 * Compatibility with core plugin.
 
-= 3.2.2 =
+= 3.2.2 - 2026-06-29 =
 * Fixed PHP fatal error from background processing.
 
-= 3.2.1 =
+= 3.2.1 - 2026-06-22 =
 * Fixed bug with Yandex-related bulk actions not working.
 
-= 3.2.0 =
+= 3.2.0 - 2026-06-16 =
 * Added Yandex support in SEO Stats.
 * Added basic Yandex indexing status support.
 * Fixed: Warning: Undefined array key.
 
-= 3.1.1 =
+= 3.1.1 - 2026-03-27 =
 * Added bulk-action to manually check Google/Bing index status.
 * Fixed styling issue for post list table.
 * Improved admin ui for WP 7.0
 
-= 3.1.0 =
+= 3.1.0 - 2026-02-10 =
 * Added [SEO Performance Email Report](https://crawlwp.com/article/seo-performance-email-reports/?ref=changelog).
 * Added Winners & Losers filter to SEO Stats.
 * Improved SEO Indexing page to show recently indexed and de-indexed pages.
 * Added GSC stats (impressions, clicks, position) to the Posts listing table.
 * Added filters to the post listing table to sort by Google Index status.
 
-= 3.0.14 =
+= 3.0.14 - 2025-12-01 =
 * Fixed bug where position 0 by GSC shows improvements in the chart.
 
-= 3.0.13 =
+= 3.0.13 - 2025-08-28 =
 * Added clear queue button to AutoIndex page.
 * Fixed bug with incorrect attribution of pages indexed by CrawlWP.
 
-= 3.0.12 =
+= 3.0.12 - 2025-08-11 =
 * Hot fix for Bing index status not checking.
 
-= 3.0.11 =
+= 3.0.11 - 2025-07-29 =
 * Hot fix for index status not checking.
 
-= 3.0.10 =
+= 3.0.10 - 2025-07-16 =
 * Improved how auto-indexing works.
 
-= 3.0.9 =
+= 3.0.9 - 2025-06-23 =
 * Fixed fatal error from BingService class.
 
-= 3.0.8 =
+= 3.0.8 - 2025-06-21 =
 * Added Bing support in SEO Stats.
 * Improvements to auto-indexing.
 
-= 3.0.7 =
+= 3.0.7 - 2025-05-20 =
 * Autoindex improvements.
 * Improved GSC property detection.
 * Fixed bug where Database update didn't work.
 * Fixed sorting by Position in SEO Stats page
 
-= 3.0.6 =
+= 3.0.6 - 2025-04-14 =
 * Added basic Bing indexing status and stat support.
 * Added feature to ignore items for indexing.
 * Fixed bug where sidebar metabox didn't show up for all supported CPT.
@@ -113,27 +113,27 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 * Fixed bug with submitting for indexing resulting to white-page.
 * Normalized post/term URL so filter can be used to rewrite them
 
-= 3.0.5 =
+= 3.0.5 - 2025-03-25 =
 * GSC improvements.
 * Fixed bug with default pagination record limit.
 
-= 3.0.4 =
+= 3.0.4 - 2025-03-16 =
 * Added ordering by pageType to the autoindex page.
 * Cron improvements.
 * Only show GSC website selection admin notice if api key is set.
 
-= 3.0.3 =
+= 3.0.3 - 2025-03-10 =
 * Fixed search issue on autoindex page.
 
-= 3.0.2 =
+= 3.0.2 - 2025-02-16 =
 * Added filtering by "not checked" to the SEO indexing page.
 
-= 3.0.1 =
+= 3.0.1 - 2024-12-08 =
 * Fixed bug where missing pages sync might not work correctly.
 * Fixed bug where value to number_format might be null.
 * Fixed sql query issue with newer mysql versions.
 * Fixed autosync of index pages not working on activation.
 * Fixed bug where url with www didn’t work for SEO Stats.
 
-= 3.0.0 =
+= 3.0.0 - 2024-11-08 =
 * The genesis
