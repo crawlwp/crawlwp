@@ -26,15 +26,14 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 * Added the reason Google hasn't indexed each page to SEO Indexing, with how to fix it.
 * Added index and ranking alerts by email.
 * Added Google Analytics: an Analytics page, a dashboard widget and a Visitors view for each post.
-* Added automatic share images for posts and terms with no social image.
+* Added optional automatic share images for posts and terms with no social image.
 * Added Advanced Local SEO: multiple locations and special opening hours.
 * Added Premium rich result types: Job posting and Local business.
 * Added Write with AI for many rows at once in the Bulk Editor.
 * Added Role Manager under Settings > Advanced.
-* Added support for Connect with Google and Connect with Bing when no API key is set.
+* Added support for Connect with Google and Connect with Bing when no service account key or Bing API key is set. Submitting pages to Google still needs the service account key.
 * Improved: Content Refresh, SEO Stats and Analytics explain what they do and how to connect when nothing is connected, and connecting brings you back to the report.
-* Improved: pages set to noindex are left out of the SEO Indexing table, never submitted, and use no Search Console, Bing or Yandex quota.
-* Improved: the Opportunities card loads after the rest of the SEO Stats page.
+* Improved: pages set to noindex in CrawlWP are left out of the SEO Indexing table, never submitted, and use no Search Console, Bing or Yandex quota.
 * Fixed: the News and Video sitemaps showed a copy of page 1 for other page numbers instead of a 404.
 * Fixed: deprecation notices on sitemaps in WordPress 7.2.
 * Fixed: a JavaScript error on CrawlWP screens with SCRIPT_DEBUG on, which also broke the SEO Stats table buttons.
