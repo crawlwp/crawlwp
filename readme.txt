@@ -30,8 +30,8 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 * Fixed: SEO Stats filters didn't find keywords with an apostrophe.
 * Fixed: PHP warnings when an address had a list where CrawlWP expected a single value.
 * Fixed: deprecation notices in PHP 8.1 to 8.6, and Premium's scripts no longer use deprecated jQuery functions.
-* Fixed: on multisite, deleting Premium from another site used that site's "Remove Data on Uninstall" setting for the whole network. The main site's setting now decides.
-* Fixed: with "Remove Data on Uninstall" on, deleting Premium left some data behind: Local SEO location settings, video sitemap data and not-indexed reasons.
+* Fixed: on multisite, deleting Premium from a subsite used that subsite's "Remove Data on Uninstall" setting for the whole network, which could erase Premium's data on every site. The main site's setting now decides.
+* Fixed: with "Remove Data on Uninstall" on, deleting Premium left some data behind, such as Local SEO location settings, video sitemap data and not-indexed reasons.
 * Fixed: failed Google URL inspections logged Google's raw response instead of its message.
 * Fixed: special opening hours cut off times such as "02:00 PM".
 * Fixed: the Opportunities subtitle ran into the note about Google's last two days.
