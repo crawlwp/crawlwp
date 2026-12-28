@@ -3,7 +3,7 @@ Tags: seo, indexnow, seo index, seo insights, seo plugin
 Requires at least: 6.9
 Requires PHP: 8.1
 Tested up to: 7.2
-Stable tag: 3.4.0
+Stable tag: 3.4.1
 License: GPL-2.0+
 
 SEO plugin for indexing WordPress content and monitoring search engine performance.
@@ -17,6 +17,19 @@ SEO plugin for indexing WordPress content and monitoring search engine performan
 Please visit the [plugin page](https://crawlwp.com/) with any questions.
 
 == Changelog ==
+
+= 3.4.1 - 2026-12-28 =
+* Improved: keywords in the SEO Stats, Opportunities and Content Refresh tables wrap between words instead of in the middle of a word.
+* Improved: SEO Stats pages are built only for users who are allowed to see them.
+* Improved: alerts no longer suggest that emails arrive the same day. Search Console data is about two days behind.
+* Improved: Premium runs on PHP 8.1 to 8.6 without deprecation notices, and its scripts no longer use functions that jQuery 4 removes.
+* Fixed: Premium's database tables were missing after activating it with WP-CLI, until someone opened wp-admin.
+* Fixed: Bing Stats crashed when the page address contained a badly formed filter.
+* Fixed: SEO Stats filters didn't find keywords with an apostrophe.
+* Fixed: a keyword exported from SEO Stats that starts with a formula sign could run as a formula in a spreadsheet.
+* Fixed: failed Google URL inspections logged Google's raw response instead of its message.
+* Fixed: special opening hours cut off times such as "02:00 PM".
+* Fixed: the Opportunities subtitle ran into the note about Google's last two days.
 
 = 3.4.0 - 2026-12-15 =
 * Requires PHP 8.1, WordPress 6.9 and CrawlWP 3.2.0 or later.
