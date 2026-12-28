@@ -19,7 +19,7 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 == Changelog ==
 
 = 3.4.1 - 2026-12-28 =
-* Improved: keywords and page addresses in the Google, Bing and Yandex Stats tables no longer break in the middle of a word, and the tables sit side by side only on screens 1280px or wider.
+* Improved: keywords in the Google, Bing and Yandex Stats tables no longer break in the middle of a word, page addresses break only when they don't fit, and the tables sit side by side only on screens 1280px or wider.
 * Improved: page addresses in Opportunities, Content Refresh and the not-indexed panel break only when they don't fit.
 * Improved: alerts no longer suggest that emails arrive the same day. Search Console data is about two days behind.
 * Improved: updated the DataTables library used by the SEO Stats tables.
@@ -29,7 +29,7 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 * Fixed: a badly formed filter in the address crashed Bing Stats, and Yandex Stats logged a warning for some keywords.
 * Fixed: SEO Stats filters didn't find keywords with an apostrophe.
 * Fixed: PHP warnings when an address had a list where CrawlWP expected a single value.
-* Fixed: deprecation notices in PHP 8.1 to 8.6, and deprecated jQuery functions in Premium's scripts.
+* Fixed: deprecation notices in PHP 8.1 to 8.6, and Premium's scripts no longer use deprecated jQuery functions.
 * Fixed: failed Google URL inspections logged Google's raw response instead of its message.
 * Fixed: special opening hours cut off times such as "02:00 PM".
 * Fixed: the Opportunities subtitle ran into the note about Google's last two days.
