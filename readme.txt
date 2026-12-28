@@ -3,7 +3,7 @@ Tags: seo, indexnow, seo index, seo insights, seo plugin
 Requires at least: 6.9
 Requires PHP: 8.1
 Tested up to: 7.2
-Stable tag: 3.4.0
+Stable tag: 3.4.1
 License: GPL-2.0+
 
 SEO plugin for indexing WordPress content and monitoring search engine performance.
@@ -17,6 +17,24 @@ SEO plugin for indexing WordPress content and monitoring search engine performan
 Please visit the [plugin page](https://crawlwp.com/) with any questions.
 
 == Changelog ==
+
+= 3.4.1 - 2026-12-28 =
+* Improved: keywords in the Google, Bing and Yandex Stats tables no longer break in the middle of a word, page addresses break only when they don't fit, and the tables sit side by side only on screens 1280px or wider.
+* Improved: page addresses in Opportunities, Content Refresh and the not-indexed panel break only when they don't fit.
+* Improved: alerts no longer suggest that emails arrive the same day. Search Console data is about two days behind.
+* Improved: updated the DataTables library used by the SEO Stats tables.
+* Fixed: visitors who weren't logged in could make the site request SEO Stats data from Google, Bing or Yandex, or look up the Search Console property again.
+* Fixed: keywords and page addresses copied or downloaded from the SEO Stats tables could run as formulas in a spreadsheet when they started with =, +, - or @.
+* Fixed: Premium's database tables were missing after activating it with WP-CLI, until someone opened wp-admin.
+* Fixed: a badly formed filter in the address crashed Bing Stats, and Yandex Stats logged a warning for some keywords.
+* Fixed: SEO Stats filters didn't find keywords with an apostrophe.
+* Fixed: PHP warnings when an address had a list where CrawlWP expected a single value.
+* Fixed: deprecation notices in PHP 8.1 to 8.6, and Premium's scripts no longer use deprecated jQuery functions.
+* Fixed: on multisite, deleting Premium from a subsite used that subsite's "Remove Data on Uninstall" setting for the whole network, which could erase Premium's data on every site. The main site's setting now decides.
+* Fixed: with "Remove Data on Uninstall" on, deleting Premium left some data behind, such as Local SEO location settings, video sitemap data and not-indexed reasons.
+* Fixed: failed Google URL inspections logged Google's raw response instead of its message.
+* Fixed: special opening hours cut off times such as "02:00 PM".
+* Fixed: the Opportunities subtitle ran into the note about Google's last two days.
 
 = 3.4.0 - 2026-12-15 =
 * Requires PHP 8.1, WordPress 6.9 and CrawlWP 3.2.0 or later.
