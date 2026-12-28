@@ -19,14 +19,17 @@ Please visit the [plugin page](https://crawlwp.com/) with any questions.
 == Changelog ==
 
 = 3.4.1 - 2026-12-28 =
-* Improved: keywords in the SEO Stats, Opportunities and Content Refresh tables wrap between words instead of in the middle of a word.
-* Improved: SEO Stats pages are built only for users who are allowed to see them.
+* Improved: keywords and page addresses in the Google, Bing and Yandex Stats tables no longer break in the middle of a word, and the tables sit side by side only on screens 1280px or wider.
+* Improved: page addresses in Opportunities, Content Refresh and the not-indexed panel break only when they don't fit.
 * Improved: alerts no longer suggest that emails arrive the same day. Search Console data is about two days behind.
-* Improved: Premium runs on PHP 8.1 to 8.6 without deprecation notices, and its scripts no longer use functions that jQuery 4 removes.
+* Improved: updated the DataTables library used by the SEO Stats tables.
+* Fixed: visitors who weren't logged in could make the site request SEO Stats data from Google, Bing or Yandex, or look up the Search Console property again.
+* Fixed: keywords and page addresses copied or downloaded from the SEO Stats tables could run as formulas in a spreadsheet when they started with =, +, - or @.
 * Fixed: Premium's database tables were missing after activating it with WP-CLI, until someone opened wp-admin.
-* Fixed: Bing Stats crashed when the page address contained a badly formed filter.
+* Fixed: a badly formed filter in the address crashed Bing Stats, and Yandex Stats logged a warning for some keywords.
 * Fixed: SEO Stats filters didn't find keywords with an apostrophe.
-* Fixed: a keyword exported from SEO Stats that starts with a formula sign could run as a formula in a spreadsheet.
+* Fixed: PHP warnings when an address had a list where CrawlWP expected a single value.
+* Fixed: deprecation notices in PHP 8.1 to 8.6, and deprecated jQuery functions in Premium's scripts.
 * Fixed: failed Google URL inspections logged Google's raw response instead of its message.
 * Fixed: special opening hours cut off times such as "02:00 PM".
 * Fixed: the Opportunities subtitle ran into the note about Google's last two days.
